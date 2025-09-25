@@ -1,0 +1,46 @@
+body{
+    background-color:floralwhite;
+}
+.title-tipe{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    text-align: center;
+    color: rgb(71, 58, 42);
+    padding-top: 3%;
+}
+.columns{
+    display: flex;
+    flex-wrap: wrap;
+    margin: auto;
+    padding: 20px;
+    justify-content: center;
+    margin: auto;
+}
+.columns .cards-drinks{
+    background-color:#fff;
+    width: 150px;
+    height: 300px;
+    border-radius: 10px;
+    box-shadow: 0 3px 3px rgba(255, 255, 255);
+    overflow: hidden;
+    margin: 10px; 
+    text-align: center;
+    transition: all 0.25s;
+}
+.columns .cards-drinks:hover{
+    transform: translateY(-15px);
+box-shadow: 0 1px 10px rgba(255, 255, 255);
+}
+.columns .cards-drinks h5{
+       color:black;
+       font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+       text-align:center;
+       font-size: 20px;
+       font-weight: 600;
+}
+.columns .cards-drinks img{
+     height: 180px;
+     width: 150px;
+}
+
+
+
